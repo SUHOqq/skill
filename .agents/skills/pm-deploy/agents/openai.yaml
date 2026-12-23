@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Skill Deploy"
+  short_description: "Write, convert, deploy, and verify platform skills"
+  default_prompt: "Use $pm-deploy to prepare, deploy, and verify this PhanthyMotus task skill."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ROS2 Plan"
+  short_description: "Decompose natural language into ROS 2 plans"
+  default_prompt: "Use $ros2-plan to decompose this robot task into a verifiable ROS 2 execution plan."
